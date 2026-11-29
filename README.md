@@ -8,7 +8,7 @@
 
 ## Запуск
 
-Для полного запуска выполните команду из каталога `task-tracker-deploy` после подготовки `.env`. [Инструкция по запуску стека](https://github.com/XanderGI/task-tracker-deploy#полный-стек).
+Frontend запускается в составе Task Tracker. Для запуска всего проекта подготовьте `.env` по инструкции и выполните команду из каталога [`task-tracker-deploy`](https://github.com/XanderGI/task-tracker-deploy#полный-стек).
 
 ```bash
 docker compose -f docker-compose.prod.yaml up -d
